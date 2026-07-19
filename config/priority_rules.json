@@ -1,0 +1,27 @@
+{
+  "overdue": 100,
+  "deadline_within_1_day": 50,
+  "deadline_within_2_days": 30,
+  "deadline_within_7_days": 10,
+  "sla_breached": 60,
+  "sla_warning": 25,
+  "waiting_at_least_3_days": 20,
+  "waiting_at_least_1_day": 5,
+  "risk_high": 20,
+  "risk_critical": 35,
+  "status_blocked": 20,
+  "high_priority_not_started": 10,
+  "business_type_weights": {
+    "SEAL_CONTRACT": 15,
+    "SEAL_CERTIFICATE": 10,
+    "SEAL_CHANGE": 12,
+    "SEAL_AGREEMENT": 8,
+    "SEAL_OTHER": 0
+  },
+  "thresholds": {
+    "P0": 80,
+    "P1": 50,
+    "P2": 20,
+    "P3": 0
+  }
+}
